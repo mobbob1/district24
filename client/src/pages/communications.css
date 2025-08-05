@@ -1,0 +1,174 @@
+/* Communications Component Styles */
+
+.communications-container {
+  padding: 20px 0;
+}
+
+/* Campaign Card Styles */
+.campaign-card {
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.campaign-card:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Template Selection */
+.template-item {
+  cursor: pointer;
+  border-left: 3px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.template-item:hover {
+  background-color: #f8f9fa;
+  border-left-color: #007bff;
+}
+
+.template-item.active {
+  background-color: #e9f0ff;
+  border-left-color: #007bff;
+}
+
+/* SMS Character Counter */
+.char-counter {
+  font-size: 0.8rem;
+  text-align: right;
+}
+
+.char-counter.warning {
+  color: #ffc107;
+}
+
+.char-counter.danger {
+  color: #dc3545;
+}
+
+/* Recipients List */
+.recipients-container {
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.recipient-item {
+  padding: 8px 12px;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.recipient-item:last-child {
+  border-bottom: none;
+}
+
+.recipient-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.recipient-name {
+  font-weight: 500;
+}
+
+.recipient-phone {
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+/* Campaign History Table */
+.campaign-table th {
+  font-weight: 600;
+  background-color: #f8f9fa;
+}
+
+.campaign-status-badge {
+  font-size: 0.75rem;
+  padding: 5px 8px;
+}
+
+/* Campaign Details Modal */
+.campaign-details-header {
+  border-bottom: 1px solid #e9ecef;
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+}
+
+.campaign-message-content {
+  background-color: #f8f9fa;
+  border-radius: 4px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.api-response-container {
+  max-height: 200px;
+  overflow-y: auto;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+  padding: 10px;
+  font-family: monospace;
+  font-size: 0.85rem;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .recipients-container {
+    max-height: 300px;
+  }
+  
+  .campaign-table {
+    font-size: 0.85rem;
+  }
+}
+
+/* Loading States */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.loading-text {
+  margin-top: 15px;
+  color: #6c757d;
+}
+
+/* Empty States */
+.empty-state {
+  text-align: center;
+  padding: 30px;
+  color: #6c757d;
+}
+
+/* SMS Templates Modal */
+.template-list-item {
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.template-list-item:hover {
+  background-color: #f8f9fa;
+}
+
+.template-list-item.selected {
+  background-color: #e9f0ff;
+}
+
+.template-name {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.template-content {
+  font-size: 0.9rem;
+  color: #495057;
+}
+
+.template-chars {
+  font-size: 0.75rem;
+  color: #6c757d;
+}

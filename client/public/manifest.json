@@ -1,0 +1,9 @@
+{
+  "short_name": "District 24",
+  "name": "District 24 Restaurant Management System",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}

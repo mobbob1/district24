@@ -1,0 +1,94 @@
+/* Order Tracking Styles */
+.order-tracking {
+  padding: 20px 0;
+}
+
+.status-tracker {
+  margin: 30px 0;
+  position: relative;
+}
+
+.status-line {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin-bottom: 10px;
+  padding: 0 10%;
+}
+
+.status-line:before {
+  content: '';
+  position: absolute;
+  height: 4px;
+  background-color: #e9ecef;
+  width: 80%;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+.status-progress {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #e9ecef;
+  position: relative;
+  z-index: 2;
+}
+
+.status-progress.active {
+  background-color: #007bff;
+}
+
+.status-labels {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 5%;
+}
+
+.status-label {
+  font-size: 0.85rem;
+  color: #6c757d;
+  text-align: center;
+  width: 25%;
+}
+
+.status-label.current {
+  color: #007bff;
+  font-weight: bold;
+}
+
+.admin-dashboard .card {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.admin-dashboard table tr {
+  cursor: pointer;
+}
+
+.admin-dashboard table tr:hover {
+  background-color: rgba(0, 123, 255, 0.05);
+}
+
+/* Order Details */
+.order-details h3 {
+  color: #343a40;
+}
+
+.current-status {
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  .status-labels {
+    flex-wrap: wrap;
+  }
+  
+  .status-label {
+    font-size: 0.75rem;
+  }
+}
